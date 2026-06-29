@@ -1,0 +1,86 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:white;
+}
+
+.header{
+    width:90%;
+    margin:auto;
+    margin-top:20px;
+}
+
+.logo{
+    float:left;
+}
+
+.logo img{
+    width:35px;
+    vertical-align:middle;
+}
+
+.logo span{
+    font-size:24px;
+    font-weight:bold;
+    margin-left:10px;
+}
+
+.menu{
+    float:right;
+    margin-top:10px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:gray;
+    margin-left:25px;
+    font-size:15px;
+}
+
+.menu a:hover{
+    color:black;
+}
+
+.main{
+    clear:both;
+    width:90%;
+    margin:auto;
+    margin-top:80px;
+}
+
+.text{
+    width:40%;
+    float:left;
+}
+
+.text h1{
+    font-size:45px;
+}
+
+.text p{
+    color:gray;
+    line-height:25px;
+    margin-top:20px;
+}
+
+button{
+    margin-top:30px;
+    width:170px;
+    height:50px;
+    border:none;
+    border-radius:30px;
+    background:#4c59ff;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.picture{
+    width:50%;
+    float:right;
+    text-align:right;
+}
+
+.picture img{
+    width:550px;
+}
